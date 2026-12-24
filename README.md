@@ -1,41 +1,26 @@
 # Abhinav Portfolio
 
-A personal portfolio website built to showcase my profile, skills, and work through a clean and interactive web interface.
+A responsive scrolling portfolio for Abhinav Sai Ganla, built with HTML, CSS and JavaScript.
 
-## About the Project
+## Core Projects (2)
 
-Abhinav Portfolio is a personal website developed using HTML, CSS, and JavaScript. It presents information in an organized format while providing visitors with an easy way to explore the portfolio.
-
-The project focuses on front-end development, visual design, and interactive web experiences.
+1. **SAMRAKSHA** — Secure digital prescription platform with QR verification, prescription tracking and role-based access.
+2. **RecallOps** — AI-powered incident response with root-cause analysis, historical incident retrieval, human-approved remediation and recovery verification.
 
 ## Features
 
-* Clean and interactive user interface
-* Personal portfolio presentation
-* Responsive web design
-* Interactive elements using JavaScript
-* Organized layout and styling
-* Hosted using GitHub Pages
+- Responsive layout and mobile navigation
+- Scroll progress and subtle entrance animations
+- Reduced-motion support
+- Project showcases, skills, experience and contact information
 
-## Tech Stack
+## Project structure
 
-* **HTML5** – Structures the website content.
-* **CSS3** – Handles the visual design, layout, and styling.
-* **JavaScript** – Adds interactive functionality.
-* **GitHub Pages** – Hosts the website.
-
-## Project Structure
-
-Abhinav-Portfolio/
-├── index.html
-├── style.css
-├── script.js
-└── README.md
-
-## URL
-
-https://abhinavprog.github.io/Abhinav-Portfolio/
+- `index.html` — Portfolio content
+- `style.css` — Visual design and responsive layout
+- `script.js` — Navigation and scroll interactions
+- `README.md` — Project information
 
 ## Deployment
 
-The website is deployed using GitHub Pages.
+Publish the repository root using GitHub Pages. No build step is required.
