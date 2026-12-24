@@ -24,3 +24,9 @@ A responsive scrolling portfolio for Abhinav Sai Ganla, built with HTML, CSS and
 ## Deployment
 
 Publish the repository root using GitHub Pages. No build step is required.
+
+## Live Portfolio
+
+[Visit Abhinav's Portfolio](https://abhinavprog.github.io/Abhinav-Portfolio/)
+
+The portfolio is hosted and deployed using GitHub Pages.
